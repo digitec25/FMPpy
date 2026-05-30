@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fletes y Mudanzas Perera — Mudanzas y fletes profesionales en Asunción y Gran Asunción, Paraguay. Servicio garantizado, puntual y accesible.">
+  <title>FMP — Fletes y Mudanzas Perera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVEGACIÓN FIJA
+  ══════════════════════════════════════ -->
+  <nav>
+    <div class="nav-logo" onclick="goto('inicio')">F<em>M</em>P</div>
+
+    <ul class="nav-links">
+      <li><a id="nl-inicio"       onclick="goto('inicio')"       class="active">Inicio</a></li>
+      <li><a id="nl-servicios"    onclick="goto('servicios')">Servicios</a></li>
+      <li><a id="nl-nosotros"     onclick="goto('nosotros')">Nosotros</a></li>
+      <li><a id="nl-testimonios"  onclick="goto('testimonios')">Testimonios</a></li>
+      <li><a id="nl-contacto"     onclick="goto('contacto')">Contacto</a></li>
+      <li><a href="https://wa.me/+595991189696" class="cta-link" target="_blank">📱 Cotizar</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Menú mobile -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a onclick="goto('inicio');      closeMenu()">Inicio</a>
+    <a onclick="goto('servicios');   closeMenu()">Servicios</a>
+    <a onclick="goto('nosotros');    closeMenu()">Nosotros</a>
+    <a onclick="goto('testimonios'); closeMenu()">Testimonios</a>
+    <a onclick="goto('contacto');    closeMenu()">Contacto</a>
+    <a href="https://wa.me/+595991189696" target="_blank">📱 Cotizar por WhatsApp</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       PAGE: INICIO
+  ══════════════════════════════════════ -->
+  <div class="page active" id="page-inicio">
+
+    <!-- HERO -->
+    <section class="hero-wrap">
+      <div class="hero-grid"></div>
+
+      <div class="hero-left">
+        <div class="hero-tag">Paraguay · Asunción · Gran Asunción</div>
+        <h1 class="hero-h1">
+          Tu mudanza,<br>
+          <span class="ac">en buenas<br>manos.</span>
+        </h1>
+        <p class="hero-sub">
+          Fletes y mudanzas profesionales con más de 3 años de experiencia.
+          Cargamos, transportamos y descargamos con el mayor cuidado posible.
+        </p>
+        <div class="btn-row">
+          <a href="https://wa.me/+595991189696" class="btn-primary" target="_blank">📱 Escribir por WhatsApp</a>
+          <a class="btn-ghost" onclick="goto('servicios')">Ver servicios →</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="stat-card">
+          <div class="stat-num">100<span class="ac">%</span></div>
+          <div class="stat-lbl">Entregas garantizadas</div>
+        </div>
+        <div class="stat-row2">
+          <div class="stat-card">
+            <div class="stat-num" style="font-size:2.25rem;">3<span class="ac">+</span></div>
+            <div class="stat-lbl">Años de experiencia</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" style="font-size:2.25rem;"><span class="ac">#</span>1</div>
+            <div class="stat-lbl">Confianza & calidad</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="font-size:1.6rem; color:rgba(255,255,255,0.65);">
+            Presupuesto <span class="ac">sin costo</span>
+          </div>
+          <div class="stat-lbl">Adaptado a tu necesidad y bolsillo</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker">
+      <div class="ticker-inner">
+        <span class="ticker-item">FLETES LOCALES</span><span class="ticker-dot"></span>
+        <span class="ticker-item">MUDANZAS COMPLETAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">ASUNCIÓN &amp; GRAN ASUNCIÓN</span><span class="ticker-dot"></span>
+        <span class="ticker-item">ARRASTRE DE MOTOS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">TRASLADO DE OFICINAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">EMPLAYE PROFESIONAL</span><span class="ticker-dot"></span>
+        <span class="ticker-item">PRECIOS ACCESIBLES</span><span class="ticker-dot"></span>
+        <!-- duplicado para loop continuo -->
+        <span class="ticker-item">FLETES LOCALES</span><span class="ticker-dot"></span>
+        <span class="ticker-item">MUDANZAS COMPLETAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">ASUNCIÓN &amp; GRAN ASUNCIÓN</span><span class="ticker-dot"></span>
+        <span class="ticker-item">ARRASTRE DE MOTOS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">TRASLADO DE OFICINAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">EMPLAYE PROFESIONAL</span><span class="ticker-dot"></span>
+        <span class="ticker-item">PRECIOS ACCESIBLES</span><span class="ticker-dot"></span>
+      </div>
+    </div>
+
+    <!-- SERVICIOS PREVIEW -->
+    <section class="sec sec-cream">
+      <span class="sec-tag">Lo que hacemos</span>
+      <h2 class="sec-title">Nuestros <span class="ac">Servicios</span></h2>
+      <p class="sec-lead">
+        Desde mudanzas pequeñas hasta traslados de oficina, cubrimos todas tus
+        necesidades de transporte en Asunción y Gran Asunción.
+      </p>
+
+      <div class="srv-preview-grid">
+        <div class="srv-preview-card" onclick="goto('servicios')">
+          <div class="srv-preview-num">01</div>
+          <div class="srv-preview-icon">🚛</div>
+          <div class="srv-preview-name">Fletes y Mudanzas</div>
+          <p class="srv-preview-desc">Retiro y entrega en cualquier punto. Carga y descarga especializada con equipo capacitado.</p>
+        </div>
+        <div class="srv-preview-card" onclick="goto('servicios')">
+          <div class="srv-preview-num">02</div>
+          <div class="srv-preview-icon">🏢</div>
+          <div class="srv-preview-name">Traslado de Oficinas</div>
+          <p class="srv-preview-desc">Servicio integral de embalaje, transporte y montaje para retomar operaciones sin contratiempos.</p>
+        </div>
+        <div class="srv-preview-card" onclick="goto('servicios')">
+          <div class="srv-preview-num">03</div>
+          <div class="srv-preview-icon">🏍️</div>
+          <div class="srv-preview-name">Arrastre de Motos</div>
+          <p class="srv-preview-desc">Transporte especializado para motocicletas de todas las cilindradas con seguridad garantizada.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem; text-align:center;">
+        <a class="btn-primary" onclick="goto('servicios')">Ver todos los servicios →</a>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="sec sec-dark">
+      <span class="sec-tag">Por qué elegirnos</span>
+      <h2 class="sec-title">Responsabilidad<br><span class="ac">y Compromiso</span></h2>
+
+      <div class="why-grid">
+        <div class="why-item">
+          <span class="why-icon">🛡️</span>
+          <div class="why-name">100% Garantizado</div>
+          <p class="why-desc">Responsabilidad total en cada traslado. Tu carga llega segura y en tiempo, sin excepciones.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">⚡</span>
+          <div class="why-name">Puntualidad Total</div>
+          <p class="why-desc">Respetamos tu tiempo. Llegamos en la hora pactada y cumplimos con todos los plazos de entrega.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">👷</span>
+          <div class="why-name">Equipo Capacitado</div>
+          <p class="why-desc">Personal con amplia experiencia en carga, descarga y manejo de objetos delicados y voluminosos.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">🚚</span>
+          <div class="why-name">Flota Moderna</div>
+          <p class="why-desc">Camiones confiables y seguros para todo tipo de mudanza, desde pequeña hasta mediana escala.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS PREVIEW -->
+    <section class="sec sec-white">
+      <span class="sec-tag">Lo que dicen nuestros clientes</span>
+      <h2 class="sec-title">Clientes <span class="ac">Satisfechos</span></h2>
+
+      <div class="test-mini-grid">
+        <div class="test-card">
+          <div class="test-quote">"</div>
+          <p class="test-text">Excelente servicio. Fueron puntuales, cuidadosos con mis muebles y muy profesionales. Todo llegó en perfectas condiciones.</p>
+          <div class="test-author">
+            <div class="test-avatar">LG</div>
+            <div>
+              <div class="test-name">Luis Gonzales</div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card">
+          <div class="test-quote">"</div>
+          <p class="test-text">Contraté el servicio para una mudanza de última hora y quedé sorprendida con la rapidez y organización del equipo. ¡10/10!</p>
+          <div class="test-author">
+            <div class="test-avatar">AM</div>
+            <div>
+              <div class="test-name">Ana Martínez</div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem; text-align:center;">
+        <a class="btn-primary" onclick="goto('testimonios')">Ver todos los testimonios →</a>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <div class="cta-strip">
+      <div>
+        <div class="cta-strip-t">¿Listo para tu mudanza?<br>Contactanos ahora.</div>
+        <p class="cta-strip-s">Tu solución de transporte, siempre a tu alcance.</p>
+      </div>
+      <a href="https://wa.me/+595991189696" class="btn-white" target="_blank">📱 Escribir por WhatsApp</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <span class="ft-logo">F<em>M</em>P</span>
+          <p class="ft-about">Fletes y Mudanzas Perera — Tu mudanza en buenas manos. Servicio profesional, puntual y garantizado en Asunción y Gran Asunción, Paraguay.</p>
+          <div class="ft-social">
+            <a href="https://www.facebook.com/profile.php?id=100089657584636" class="ft-soc" target="_blank">fb</a>
+            <a href="https://www.instagram.com/fletes.mudanzas.perera1/"       class="ft-soc" target="_blank">ig</a>
+            <a href="https://wa.me/+595991189696"                               class="ft-soc" target="_blank">wa</a>
+          </div>
+        </div>
+        <div class="ft-col">
+          <h4>Páginas</h4>
+          <ul>
+            <li><a onclick="goto('inicio')">Inicio</a></li>
+            <li><a onclick="goto('servicios')">Servicios</a></li>
+            <li><a onclick="goto('nosotros')">Nosotros</a></li>
+            <li><a onclick="goto('testimonios')">Testimonios</a></li>
+            <li><a onclick="goto('contacto')">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a onclick="goto('servicios')">Mudanzas Completas</a></li>
+            <li><a onclick="goto('servicios')">Mudanzas Pequeñas</a></li>
+            <li><a onclick="goto('servicios')">Traslado de Oficina</a></li>
+            <li><a onclick="goto('servicios')">Arrastre de Motos</a></li>
+            <li><a onclick="goto('servicios')">Emplaye Profesional</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/+595991189696"                                       target="_blank">+595 991 189 696</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=100089657584636"           target="_blank">Facebook</a></li>
+            <li><a href="https://www.instagram.com/fletes.mudanzas.perera1/"               target="_blank">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bot">
+        <p>© 2025 Fletes y Mudanzas Perera. Todos los derechos reservados.</p>
+        <p>Asunción, Paraguay</p>
+      </div>
+    </footer>
+  </div><!-- /page-inicio -->
+
+
+  <!-- ══════════════════════════════════════
+       PAGE: SERVICIOS
+  ══════════════════════════════════════ -->
+  <div class="page" id="page-servicios">
+
+    <div class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-tag">Lo que ofrecemos</div>
+        <h1 class="page-title">Nuestros<br><span class="accent">Servicios</span></h1>
+      </div>
+    </div>
+
+    <div class="ticker">
+      <div class="ticker-inner">
+        <span class="ticker-item">MUDANZAS COMPLETAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">MUDANZAS PEQUEÑAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">TRASLADO DE OFICINAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">ARRASTRE DE MOTOS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">EMPLAYE PROFESIONAL</span><span class="ticker-dot"></span>
+        <span class="ticker-item">MUDANZAS COMPLETAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">MUDANZAS PEQUEÑAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">TRASLADO DE OFICINAS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">ARRASTRE DE MOTOS</span><span class="ticker-dot"></span>
+        <span class="ticker-item">EMPLAYE PROFESIONAL</span><span class="ticker-dot"></span>
+      </div>
+    </div>
+
+    <!-- Mudanzas Completas -->
+    <div class="srv-section" style="background:var(--cream);">
+      <h2 class="srv-h2"><span class="srv-icon">📦</span> Mudanzas Completas</h2>
+      <div class="srv-cards">
+        <div class="srv-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/22.jpg" alt="Carga y descarga especializada" loading="lazy">
+          <div class="srv-card-body">
+            <p class="srv-card-text">Carga y descarga especializada en mudanzas. Manejo profesional de todos tus enseres con el máximo cuidado.</p>
+          </div>
+        </div>
+        <div class="srv-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/23-2.jpg" alt="Transporte seguro" loading="lazy">
+          <div class="srv-card-body">
+            <p class="srv-card-text">Transporte seguro de tus pertenencias. Vehículos modernos y equipo capacitado para cada traslado.</p>
+          </div>
+        </div>
+        <div class="srv-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/17.jpg" alt="Empaque y protección" loading="lazy">
+          <div class="srv-card-body">
+            <p class="srv-card-text">Empaque y protección de muebles y electrodomésticos. Garantizamos que todo llegue en perfectas condiciones.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mudanzas Pequeñas -->
+    <div class="srv-section" style="background:var(--white);">
+      <h2 class="srv-h2"><span class="srv-icon">🛻</span> Mudanzas Pequeñas</h2>
+      <div class="srv-cards" style="grid-template-columns:1fr 1fr; max-width:680px;">
+        <div class="srv-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/20.jpg" alt="Flete pequeño" loading="lazy">
+          <div class="srv-card-body">
+            <p class="srv-card-text">Ideal para fletes de 1 a 2 artículos. Rápido, puntual y accesible para tus necesidades cotidianas.</p>
+          </div>
+        </div>
+        <div class="srv-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/9.jpg" alt="Flete pequeño 2" loading="lazy">
+          <div class="srv-card-body">
+            <p class="srv-card-text">Servicio ágil para mudanzas de escala reducida. Coordinamos retiro y entrega en el horario que te convenga.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Traslado de Oficina + Embalaje -->
+    <div class="srv-highlight">
+      <span class="sec-tag">Servicios especializados</span>
+      <h2 class="sec-title" style="color:var(--white); margin-top:0.25rem;">
+        Traslados de <span class="ac">Oficina</span><br>y <span class="ac">Embalaje</span>
+      </h2>
+      <div class="srv-hl-grid">
+        <div class="srv-hl-item">
+          <img src="https://fletesymudanzasperera.netlify.app/images/25.jpg" alt="Traslado de oficina" class="srv-hl-img" loading="lazy">
+          <div>
+            <div class="srv-hl-name">Traslados de Oficina</div>
+            <p class="srv-hl-desc">
+              Facilitamos el proceso de cambio de oficina con un servicio integral que incluye
+              embalaje, transporte y montaje, para que puedas retomar tus operaciones sin contratiempos.
+            </p>
+          </div>
+        </div>
+        <div class="srv-hl-item">
+          <img src="https://fletesymudanzasperera.netlify.app/images/21.jpg" alt="Emplaye profesional" class="srv-hl-img" loading="lazy">
+          <div>
+            <div class="srv-hl-name">Emplaye Profesional</div>
+            <p class="srv-hl-desc">
+              Protegemos tus muebles, electrodomésticos y mercancías con materiales de calidad que
+              garantizan seguridad durante todo el traslado.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrastre de Motos -->
+    <div class="srv-section" style="background:var(--cream);">
+      <h2 class="srv-h2"><span class="srv-icon">🏍️</span> Arrastre de Motos</h2>
+      <p style="color:var(--gray); font-size:0.95rem; line-height:1.75; max-width:560px; margin-bottom:0.5rem;">
+        Servicio de arrastre de motocicletas seguro y eficiente para todas las cilindradas.
+        Confianza y seguridad en cada traslado.
+      </p>
+      <div class="srv-moto-grid">
+        <div class="srv-moto-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/18.jpg" alt="Arrastre de moto" loading="lazy">
+          <div class="srv-moto-caption">Servicio de arrastre seguro y eficiente</div>
+        </div>
+        <div class="srv-moto-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/19.jpg" alt="Moto en plataforma" loading="lazy">
+          <div class="srv-moto-caption">Transporte especializado en plataforma</div>
+        </div>
+        <div class="srv-moto-card">
+          <img src="https://fletesymudanzasperera.netlify.app/images/14.jpg" alt="Transporte de motocicleta" loading="lazy">
+          <div class="srv-moto-caption">Todas las cilindradas, con garantía</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-strip">
+      <div>
+        <div class="cta-strip-t">¿Necesitás uno de estos servicios?</div>
+        <p class="cta-strip-s">Contactanos y te damos un presupuesto sin costo.</p>
+      </div>
+      <a href="https://wa.me/+595991189696" class="btn-white" target="_blank">📱 Cotizar ahora</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <span class="ft-logo">F<em>M</em>P</span>
+          <p class="ft-about">Fletes y Mudanzas Perera — Tu mudanza en buenas manos. Servicio profesional, puntual y garantizado.</p>
+          <div class="ft-social">
+            <a href="https://www.facebook.com/profile.php?id=100089657584636" class="ft-soc" target="_blank">fb</a>
+            <a href="https://www.instagram.com/fletes.mudanzas.perera1/"       class="ft-soc" target="_blank">ig</a>
+            <a href="https://wa.me/+595991189696"                               class="ft-soc" target="_blank">wa</a>
+          </div>
+        </div>
+        <div class="ft-col"><h4>Páginas</h4><ul>
+          <li><a onclick="goto('inicio')">Inicio</a></li>
+          <li><a onclick="goto('servicios')">Servicios</a></li>
+          <li><a onclick="goto('nosotros')">Nosotros</a></li>
+          <li><a onclick="goto('testimonios')">Testimonios</a></li>
+          <li><a onclick="goto('contacto')">Contacto</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Servicios</h4><ul>
+          <li><a onclick="goto('servicios')">Mudanzas Completas</a></li>
+          <li><a onclick="goto('servicios')">Traslado de Oficina</a></li>
+          <li><a onclick="goto('servicios')">Arrastre de Motos</a></li>
+          <li><a onclick="goto('servicios')">Emplaye Profesional</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Contacto</h4><ul>
+          <li><a href="https://wa.me/+595991189696" target="_blank">+595 991 189 696</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100089657584636" target="_blank">Facebook</a></li>
+          <li><a href="https://www.instagram.com/fletes.mudanzas.perera1/"      target="_blank">Instagram</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bot">
+        <p>© 2025 Fletes y Mudanzas Perera. Todos los derechos reservados.</p>
+        <p>Asunción, Paraguay</p>
+      </div>
+    </footer>
+  </div><!-- /page-servicios -->
+
+
+  <!-- ══════════════════════════════════════
+       PAGE: NOSOTROS
+  ══════════════════════════════════════ -->
+  <div class="page" id="page-nosotros">
+
+    <div class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-tag">Quiénes somos</div>
+        <h1 class="page-title">Sobre<br><span class="accent">Nosotros</span></h1>
+      </div>
+    </div>
+
+    <!-- Números clave -->
+    <div class="about-nums">
+      <div class="about-num-item">
+        <div class="about-big">3+</div>
+        <div class="about-lbl">Años en el mercado</div>
+      </div>
+      <div class="about-num-item">
+        <div class="about-big">100%</div>
+        <div class="about-lbl">Entregas exitosas</div>
+      </div>
+      <div class="about-num-item">
+        <div class="about-big">ASU</div>
+        <div class="about-lbl">Cobertura Gran Asunción</div>
+      </div>
+    </div>
+
+    <!-- Historia + Video -->
+    <div class="about-grid">
+      <div class="about-body">
+        <span class="sec-tag">Nuestra historia</span>
+        <h2 class="sec-title" style="margin-bottom:1.5rem;">
+          FMP — Fletes y<br><span class="ac">Mudanzas Perera</span>
+        </h2>
+
+        <p>
+          En Fletes y Mudanzas Perera, nos hemos dedicado a brindar soluciones integrales de
+          mudanzas y fletes por más de 3 años, consolidándonos como referentes en el sector
+          gracias a nuestro compromiso con la calidad, puntualidad y confianza.
+        </p>
+        <p>
+          Ofrecemos un servicio personalizado que se adapta a las necesidades de cada cliente,
+          desde particulares que necesitan un cambio de hogar hasta empresas que buscan trasladar
+          oficinas o equipos especializados.
+        </p>
+        <p>
+          Nuestro objetivo es garantizar una experiencia eficiente y sin complicaciones, cuidando
+          cada detalle para que tus pertenencias lleguen a su destino en perfectas condiciones.
+        </p>
+        <p>
+          ¡Hacemos de tu mudanza una experiencia sencilla y sin preocupaciones!
+        </p>
+
+        <div class="about-pills">
+          <span class="pill">Arrastre de motos</span>
+          <span class="pill">Traslados foráneos</span>
+          <span class="pill">Desinstalación de mobiliario</span>
+          <span class="pill">Volado de muebles</span>
+          <span class="pill">Traslado de oficinas</span>
+          <span class="pill">Emplaye profesional</span>
+          <span class="pill">Mudanzas completas</span>
+          <span class="pill">Fletes en cualquier escala</span>
+        </div>
+
+        <div style="margin-top:2rem;">
+          <a href="https://wa.me/+595991189696" class="btn-primary" target="_blank">📱 Contáctanos</a>
+        </div>
+      </div>
+
+      <div class="about-video-side">
+        <div class="video-frame">
+          <iframe
+            src="https://drive.google.com/file/d/15WKF0NceMy0mXQhGHrUbmSIrpkrKTxny/preview"
+            allow="autoplay"
+            allowfullscreen
+            title="Video institucional FMP">
+          </iframe>
+        </div>
+        <div class="video-label">📹 Conocé nuestro equipo en acción</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-strip">
+      <div>
+        <div class="cta-strip-t">Más de 3 años<br>a tu servicio.</div>
+        <p class="cta-strip-s">Cientos de clientes satisfechos nos respaldan.</p>
+      </div>
+      <a class="btn-white" onclick="goto('testimonios')">Ver testimonios →</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <span class="ft-logo">F<em>M</em>P</span>
+          <p class="ft-about">Fletes y Mudanzas Perera — Tu mudanza en buenas manos. Más de 3 años de experiencia en Asunción.</p>
+          <div class="ft-social">
+            <a href="https://www.facebook.com/profile.php?id=100089657584636" class="ft-soc" target="_blank">fb</a>
+            <a href="https://www.instagram.com/fletes.mudanzas.perera1/"       class="ft-soc" target="_blank">ig</a>
+            <a href="https://wa.me/+595991189696"                               class="ft-soc" target="_blank">wa</a>
+          </div>
+        </div>
+        <div class="ft-col"><h4>Páginas</h4><ul>
+          <li><a onclick="goto('inicio')">Inicio</a></li>
+          <li><a onclick="goto('servicios')">Servicios</a></li>
+          <li><a onclick="goto('nosotros')">Nosotros</a></li>
+          <li><a onclick="goto('testimonios')">Testimonios</a></li>
+          <li><a onclick="goto('contacto')">Contacto</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Servicios</h4><ul>
+          <li><a onclick="goto('servicios')">Mudanzas Completas</a></li>
+          <li><a onclick="goto('servicios')">Traslado de Oficina</a></li>
+          <li><a onclick="goto('servicios')">Arrastre de Motos</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Contacto</h4><ul>
+          <li><a href="https://wa.me/+595991189696" target="_blank">+595 991 189 696</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100089657584636" target="_blank">Facebook</a></li>
+          <li><a href="https://www.instagram.com/fletes.mudanzas.perera1/"      target="_blank">Instagram</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bot">
+        <p>© 2025 Fletes y Mudanzas Perera. Todos los derechos reservados.</p>
+        <p>Asunción, Paraguay</p>
+      </div>
+    </footer>
+  </div><!-- /page-nosotros -->
+
+
+  <!-- ══════════════════════════════════════
+       PAGE: TESTIMONIOS
+  ══════════════════════════════════════ -->
+  <div class="page" id="page-testimonios">
+
+    <div class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-tag">Lo que dicen nuestros clientes</div>
+        <h1 class="page-title">Testimonios<br><span class="accent">Reales</span></h1>
+      </div>
+    </div>
+
+    <div style="background:var(--white); padding:4rem 5vw 2rem;">
+      <span class="sec-tag">Experiencias verificadas</span>
+      <h2 class="sec-title">Clientes que <span class="ac">confían</span> en FMP</h2>
+      <p class="sec-lead">Más de 3 años brindando un servicio de calidad. Estas son algunas palabras de quienes eligieron mudarse con nosotros.</p>
+    </div>
+
+    <!-- Grilla de testimonios -->
+    <div class="test-page-grid">
+      <div class="test-page-card">
+        <div class="test-page-stars">★★★★★</div>
+        <p class="test-page-text">Excelente servicio. Fueron puntuales, cuidadosos con mis muebles y muy profesionales. Todo llegó en perfectas condiciones. Sin duda los recomendaré a mis amigos y familiares.</p>
+        <div class="test-page-author">
+          <div class="test-page-av">LG</div>
+          <div>
+            <div class="test-page-name">Luis Gonzales</div>
+            <div class="test-page-verified">Cliente verificado</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-page-card">
+        <div class="test-page-stars">★★★★★</div>
+        <p class="test-page-text">El equipo fue muy amable y siempre estuvo atento a mis necesidades. Se aseguraron de empacar y transportar todo con mucho cuidado. ¡Recomiendo sus servicios ampliamente!</p>
+        <div class="test-page-author">
+          <div class="test-page-av">CR</div>
+          <div>
+            <div class="test-page-name">Carlos Ramírez</div>
+            <div class="test-page-verified">Cliente verificado</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-page-card">
+        <div class="test-page-stars">★★★★★</div>
+        <p class="test-page-text">Contraté el servicio para una mudanza de última hora y quedé sorprendida con la rapidez y organización del equipo. Además, los precios son súper accesibles. ¡10/10!</p>
+        <div class="test-page-author">
+          <div class="test-page-av">AM</div>
+          <div>
+            <div class="test-page-name">Ana Martínez</div>
+            <div class="test-page-verified">Cliente verificada</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-page-card">
+        <div class="test-page-stars">★★★★★</div>
+        <p class="test-page-text">Me mudé a otra ciudad y estaba preocupada por el transporte de mis cosas, pero hicieron todo tan fácil y sin estrés. Cumplieron con los tiempos y su atención fue excelente. ¡Muchas gracias!</p>
+        <div class="test-page-author">
+          <div class="test-page-av">MF</div>
+          <div>
+            <div class="test-page-name">María Fernanda López</div>
+            <div class="test-page-verified">Cliente verificada</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="test-stats-bar">
+      <div class="test-stat-item">
+        <div class="test-stat-big">5.0</div>
+        <div class="test-stat-lbl">Calificación promedio</div>
+      </div>
+      <div class="test-stat-item">
+        <div class="test-stat-big">★★★★★</div>
+        <div class="test-stat-lbl">Reseñas de 5 estrellas</div>
+      </div>
+      <div class="test-stat-item">
+        <div class="test-stat-big">100%</div>
+        <div class="test-stat-lbl">Clientes satisfechos</div>
+      </div>
+    </div>
+
+    <!-- CTA testimonios -->
+    <div class="test-cta-bar">
+      <div>
+        <h3>¿Ya usaste nuestros servicios?</h3>
+        <p>Compartí tu experiencia y ayudá a otros a elegir FMP.</p>
+      </div>
+      <a href="https://wa.me/+595991189696" class="btn-orange" target="_blank">📱 Dejá tu testimonio</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <span class="ft-logo">F<em>M</em>P</span>
+          <p class="ft-about">Fletes y Mudanzas Perera — Tu mudanza en buenas manos.</p>
+          <div class="ft-social">
+            <a href="https://www.facebook.com/profile.php?id=100089657584636" class="ft-soc" target="_blank">fb</a>
+            <a href="https://www.instagram.com/fletes.mudanzas.perera1/"       class="ft-soc" target="_blank">ig</a>
+            <a href="https://wa.me/+595991189696"                               class="ft-soc" target="_blank">wa</a>
+          </div>
+        </div>
+        <div class="ft-col"><h4>Páginas</h4><ul>
+          <li><a onclick="goto('inicio')">Inicio</a></li>
+          <li><a onclick="goto('servicios')">Servicios</a></li>
+          <li><a onclick="goto('nosotros')">Nosotros</a></li>
+          <li><a onclick="goto('testimonios')">Testimonios</a></li>
+          <li><a onclick="goto('contacto')">Contacto</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Servicios</h4><ul>
+          <li><a onclick="goto('servicios')">Mudanzas Completas</a></li>
+          <li><a onclick="goto('servicios')">Traslado de Oficina</a></li>
+          <li><a onclick="goto('servicios')">Arrastre de Motos</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Contacto</h4><ul>
+          <li><a href="https://wa.me/+595991189696" target="_blank">+595 991 189 696</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100089657584636" target="_blank">Facebook</a></li>
+          <li><a href="https://www.instagram.com/fletes.mudanzas.perera1/"      target="_blank">Instagram</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bot">
+        <p>© 2025 Fletes y Mudanzas Perera. Todos los derechos reservados.</p>
+        <p>Asunción, Paraguay</p>
+      </div>
+    </footer>
+  </div><!-- /page-testimonios -->
+
+
+  <!-- ══════════════════════════════════════
+       PAGE: CONTACTO
+  ══════════════════════════════════════ -->
+  <div class="page" id="page-contacto">
+
+    <div class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-tag">Estamos para vos</div>
+        <h1 class="page-title">Contacto<br><span class="accent">y Cobertura</span></h1>
+      </div>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- Info de contacto -->
+      <div class="contact-info">
+        <span class="sec-tag">Escribinos ahora</span>
+        <h2 class="sec-title" style="margin-bottom:1.25rem;">
+          Hablemos de<br><span class="ac">tu Mudanza</span>
+        </h2>
+        <p>
+          Estamos listos para ayudarte. Contactanos por cualquiera de nuestros canales
+          y te respondemos a la brevedad con un presupuesto personalizado y sin costo.
+        </p>
+
+        <div class="contact-channels">
+          <a href="https://wa.me/+595991189696" class="contact-ch" target="_blank">
+            <span class="contact-ch-icon">📱</span>
+            <div>
+              <div class="contact-ch-name">WhatsApp</div>
+              <div class="contact-ch-val">+595 991 189 696 — Respuesta inmediata</div>
+            </div>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100089657584636" class="contact-ch" target="_blank">
+            <span class="contact-ch-icon">👤</span>
+            <div>
+              <div class="contact-ch-name">Facebook</div>
+              <div class="contact-ch-val">Fletes y Mudanzas Perera</div>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/fletes.mudanzas.perera1/" class="contact-ch" target="_blank">
+            <span class="contact-ch-icon">📸</span>
+            <div>
+              <div class="contact-ch-name">Instagram</div>
+              <div class="contact-ch-val">@fletes.mudanzas.perera1</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Zonas de cobertura -->
+      <div class="contact-zones">
+        <!-- Mapa visual animado -->
+        <div class="map-visual">
+          <div class="map-bg-text">PY</div>
+          <div>
+            <div class="map-dot-wrap">
+              <div class="map-pulse"></div>
+              <div class="map-pulse map-pulse-2"></div>
+              <div class="map-dot"></div>
+            </div>
+            <div class="map-caption">
+              <span class="big">ASU</span>
+              <span class="small">Asunción &amp; Gran Asunción</span>
+            </div>
+          </div>
+        </div>
+
+        <h3>Zonas donde llegamos</h3>
+        <div class="zones-grid">
+          <div class="zone-pill">Asunción Centro</div>
+          <div class="zone-pill">San Lorenzo</div>
+          <div class="zone-pill">Lambaré</div>
+          <div class="zone-pill">Fernando de la Mora</div>
+          <div class="zone-pill">Luque</div>
+          <div class="zone-pill">Mariano Roque Alonso</div>
+          <div class="zone-pill">Villa Elisa</div>
+          <div class="zone-pill">Ñemby</div>
+          <div class="zone-pill">Capiatá</div>
+          <div class="zone-pill">Itauguá</div>
+          <div class="zone-pill">Gran Asunción</div>
+          <div class="zone-pill">Y más zonas…</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-strip">
+      <div>
+        <div class="cta-strip-t">Presupuesto sin costo,<br>en minutos.</div>
+        <p class="cta-strip-s">Contanos qué necesitás y te respondemos rápido.</p>
+      </div>
+      <a href="https://wa.me/+595991189696" class="btn-white" target="_blank">📱 Escribir por WhatsApp</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <span class="ft-logo">F<em>M</em>P</span>
+          <p class="ft-about">Fletes y Mudanzas Perera — Tu mudanza en buenas manos. Servicio profesional, puntual y garantizado.</p>
+          <div class="ft-social">
+            <a href="https://www.facebook.com/profile.php?id=100089657584636" class="ft-soc" target="_blank">fb</a>
+            <a href="https://www.instagram.com/fletes.mudanzas.perera1/"       class="ft-soc" target="_blank">ig</a>
+            <a href="https://wa.me/+595991189696"                               class="ft-soc" target="_blank">wa</a>
+          </div>
+        </div>
+        <div class="ft-col"><h4>Páginas</h4><ul>
+          <li><a onclick="goto('inicio')">Inicio</a></li>
+          <li><a onclick="goto('servicios')">Servicios</a></li>
+          <li><a onclick="goto('nosotros')">Nosotros</a></li>
+          <li><a onclick="goto('testimonios')">Testimonios</a></li>
+          <li><a onclick="goto('contacto')">Contacto</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Servicios</h4><ul>
+          <li><a onclick="goto('servicios')">Mudanzas Completas</a></li>
+          <li><a onclick="goto('servicios')">Traslado de Oficina</a></li>
+          <li><a onclick="goto('servicios')">Arrastre de Motos</a></li>
+        </ul></div>
+        <div class="ft-col"><h4>Contacto</h4><ul>
+          <li><a href="https://wa.me/+595991189696" target="_blank">+595 991 189 696</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100089657584636" target="_blank">Facebook</a></li>
+          <li><a href="https://www.instagram.com/fletes.mudanzas.perera1/"      target="_blank">Instagram</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bot">
+        <p>© 2025 Fletes y Mudanzas Perera. Todos los derechos reservados.</p>
+        <p>Asunción, Paraguay</p>
+      </div>
+    </footer>
+  </div><!-- /page-contacto -->
+
+
+  <!-- ══════════════════════════════════════
+       ESTILOS DE PÁGINA INICIO (HERO)
+       — específicos de esta página —
+  ══════════════════════════════════════ -->
+  <style>
+    /* ─── Visibilidad de páginas ─── */
+    .page        { display: none; min-height: 100vh; }
+    .page.active { display: block; }
+
+    /* ─── Hero Inicio ─── */
+    .hero-wrap {
+      min-height: calc(100vh - 68px);
+      background: var(--navy);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 68px;
+    }
+    .hero-wrap::before {
+      content: '';
+      position: absolute;
+      top: -20%; right: -8%; width: 55%; height: 140%;
+      background: linear-gradient(135deg, var(--orange) 0%, var(--orange-lt) 40%, transparent 100%);
+      opacity: 0.07;
+      transform: rotate(-15deg);
+    }
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(232,93,4,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(232,93,4,0.05) 1px, transparent 1px);
+      background-size: 55px 55px;
+    }
+    .hero-left {
+      padding: 5rem 4rem 5rem 5vw;
+      position: relative; z-index: 2;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(232,93,4,0.18);
+      color: var(--orange-lt);
+      font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase;
+      padding: 0.3rem 1rem;
+      border: 1px solid rgba(232,93,4,0.35);
+      margin-bottom: 1.5rem;
+    }
+    .hero-h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 6.5vw, 7.5rem);
+      color: var(--white); line-height: 0.92; letter-spacing: 0.02em;
+      margin-bottom: 1.5rem;
+    }
+    .hero-h1 .ac { color: var(--orange); display: block; }
+    .hero-sub {
+      color: rgba(255,255,255,0.55);
+      font-size: 1.05rem; font-weight: 300; line-height: 1.75;
+      max-width: 400px; margin-bottom: 2.5rem;
+    }
+    .hero-right {
+      padding: 4rem 5vw 4rem 2rem;
+      position: relative; z-index: 2;
+      display: flex; flex-direction: column; gap: 1.25rem;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-wrap { grid-template-columns: 1fr; }
+      .hero-right { display: none; }
+      .hero-left { padding: 4rem 5vw; }
+    }
+  </style>
+
+  <!-- ══════════════════════════════════════
+       WHATSAPP FLOTANTE
+  ══════════════════════════════════════ -->
+  <a href="https://wa.me/+595991189696" class="wa-float" target="_blank">📱 WhatsApp</a>
+
+  <script src="main.js"></script>
+</body>
+</html>
